@@ -97,5 +97,5 @@ All prompts, iterations, and manual changes are documented in
 
 ---
 
-## 📂 Project Structure
+
 
